@@ -50,7 +50,6 @@ Each feature: `domain/` (entities, use cases) | `data/` (models, repos) | `prese
 ---
 
 ## 📁 Structure
-<br>
 lib/<br>
 ├── core/ # DI, network, errors<br>
 ├── features/ # Feature modules (auth, home, cart...)<br>
