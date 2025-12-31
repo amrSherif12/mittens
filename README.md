@@ -1,16 +1,17 @@
-# mittens
+<div align="center">
 
-A new Flutter project.
+# 🧤 Mittens
 
-## Getting Started
+### E-Commerce Flutter App - Clean Architecture
 
-This project is a starting point for a Flutter application.
+[![Flutter](https://img.shields.io/badge/Flutter-3.8.1+-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
+[![BLoC](https://img.shields.io/badge/BLoC-9.1.1-8C4DFF)](https://bloclibrary.dev/)
+[![Clean Architecture](https://img.shields.io/badge/Architecture-Clean-00D9FF)](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
 
-A few resources to get you started if this is your first Flutter project:
+</div>
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🏗️ Architecture
+
+**Clean Architecture** with feature-based structure:
