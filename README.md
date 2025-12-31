@@ -50,10 +50,10 @@ Each feature: `domain/` (entities, use cases) | `data/` (models, repos) | `prese
 ---
 
 ## 📁 Structure
-
-lib/
+<br>
+lib/<br>
 ├── core/ # DI, network, errors<br>
 ├── features/ # Feature modules (auth, home, cart...)<br>
-└── presentation/ # Shared UI<br>
----## 🚀 Quick Start```bashflutter pub get# Configure API in lib/core/network/api_constants.dartflutter run```---<div align="center">**Built with Flutter & Clean Architecture**</div>
+└── presentation/ # Shared UI<br><br>
+<div align="center">**Built with Flutter & Clean Architecture**</div>
 
